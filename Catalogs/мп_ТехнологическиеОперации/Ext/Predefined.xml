@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<PredefinedData xmlns="http://v8.1c.ru/8.3/xcf/predef" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CatalogPredefinedItems" version="2.20">
+	<Item id="3bb5dde0-f573-4655-a0c9-d28d648cc7af">
+		<Name>мг_ВнеплановыйРемонт</Name>
+		<Code>000000003</Code>
+		<Description>Внеплановый ремонт</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="e9a95cd6-48ed-4a31-9991-423dcdf3f5a9">
+		<Name>мг_ВремяВПути</Name>
+		<Code>000000004</Code>
+		<Description>Время в пути</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="54ebf7f9-684e-444a-9784-9465d104356a">
+		<Name>мг_Диагностика</Name>
+		<Code>000000001</Code>
+		<Description>Диагностика</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+	<Item id="6a176f03-77f0-47bf-be5a-64d7a4c26e6c">
+		<Name>мг_ФиктивнаяОперация</Name>
+		<Code>000000002</Code>
+		<Description>Материалы</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
+</PredefinedData>

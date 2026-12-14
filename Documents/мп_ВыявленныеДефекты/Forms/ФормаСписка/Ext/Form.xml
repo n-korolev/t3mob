@@ -1,0 +1,543 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<CommandBarLocation>Top</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="Создать" id="48">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.StandardCommand.Create</CommandName>
+				<ExtendedTooltip name="СоздатьРасширеннаяПодсказка" id="49"/>
+			</Button>
+			<Button name="ФормаПоказатьМножественноеВыделение" id="67">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Item.Список.StandardCommand.ShowMultipleSelection</CommandName>
+				<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+				<ExtendedTooltip name="ФормаПоказатьМножественноеВыделениеРасширеннаяПодсказка" id="68"/>
+			</Button>
+			<Button name="ФормаОбщаяКомандаПередатьНаСервер" id="69">
+				<Type>CommandBarButton</Type>
+				<CommandName>CommonCommand.ПередатьНаСервер</CommandName>
+				<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Передать все</v8:content>
+					</v8:item>
+				</Title>
+				<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+				<ExtendedTooltip name="ФормаОбщаяКомандаПередатьНаСерверРасширеннаяПодсказка" id="70"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Button name="ОРСНезакрытымиДефектами" id="56">
+			<Type>UsualButton</Type>
+			<Representation>Text</Representation>
+			<Height>2</Height>
+			<HorizontalStretch>true</HorizontalStretch>
+			<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+			<CommandName>Form.Command.ОРСНезакрытымиДефектами</CommandName>
+			<TextColor>style:ЦветТекстаКнопкиОбщий</TextColor>
+			<BackColor>style:ЦветКнопкиОсновной</BackColor>
+			<BorderColor>style:ЦветРамкиКнопкиОбщий</BorderColor>
+			<Font ref="style:ШрифтКнопки" kind="StyleItem"/>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОР (с незакрытыми дефектами)</v8:content>
+				</v8:item>
+			</Title>
+			<Shape>Oval</Shape>
+			<ExtendedTooltip name="ОРСНезакрытымиДефектамиРасширеннаяПодсказка" id="57"/>
+		</Button>
+		<Button name="ОбновитьСтатусы" id="63">
+			<Type>UsualButton</Type>
+			<Representation>Text</Representation>
+			<Height>2</Height>
+			<HorizontalStretch>true</HorizontalStretch>
+			<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+			<CommandName>Form.Command.ОбновитьСтатусы</CommandName>
+			<TextColor>style:ЦветТекстаКнопкиОбщий</TextColor>
+			<BackColor>style:ЦветКнопкиОсновной</BackColor>
+			<BorderColor>style:ЦветРамкиКнопкиОбщий</BorderColor>
+			<Font ref="style:ШрифтКнопки" kind="StyleItem"/>
+			<Shape>Oval</Shape>
+			<ExtendedTooltip name="ОбновитьСтатусыРасширеннаяПодсказка" id="64"/>
+		</Button>
+		<Table name="Список" id="3">
+			<Representation>List</Representation>
+			<CommandBarLocation>None</CommandBarLocation>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
+			<InitialTreeView>ExpandTopLevel</InitialTreeView>
+			<EnableStartDrag>true</EnableStartDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>Список</DataPath>
+			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+			<CurrentRowUse>SelectionPresentationAndChoice</CurrentRowUse>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<UserSettingsGroup>1:02023637-7868-4a5f-8576-835a76e0c9ba</UserSettingsGroup>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="4">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<Button name="СписокКонтекстноеМенюОбщаяКомандаПередатьНаСервер" id="44">
+						<Type>CommandBarButton</Type>
+						<CommandName>CommonCommand.ПередатьНаСервер</CommandName>
+						<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Передать</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="СписокКонтекстноеМенюОбщаяКомандаПередатьНаСерверРасширеннаяПодсказка" id="45"/>
+					</Button>
+					<Button name="СписокКонтекстноеМенюДокументмп_СостоянияОбъектовРемонтаСоздатьНаОсновании" id="46">
+						<Type>CommandBarButton</Type>
+						<CommandName>Document.мп_СостоянияОбъектовРемонта.StandardCommand.CreateBasedOn</CommandName>
+						<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Ввести состояние</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="СписокКонтекстноеМенюДокументмп_СостоянияОбъектовРемонтаСоздатьНаОснованииРасширеннаяПодсказка" id="47"/>
+					</Button>
+				</ChildItems>
+			</ContextMenu>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="5">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="6"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="7">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="10"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="11"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="12">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="15"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="16"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="17">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="20"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="21"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<ColumnGroup name="ГруппаОбщее" id="65">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа общее</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа общее</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаОбщееРасширеннаяПодсказка" id="66"/>
+					<ChildItems>
+						<CheckBoxField name="Передан" id="28">
+							<DataPath>Список.Передан</DataPath>
+							<VerticalAlign>Center</VerticalAlign>
+							<CheckBoxType>Auto</CheckBoxType>
+							<ContextMenu name="ПереданКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="ПереданРасширеннаяПодсказка" id="30"/>
+						</CheckBoxField>
+						<LabelField name="Дата" id="22">
+							<DataPath>Список.Дата</DataPath>
+							<DefaultItem>true</DefaultItem>
+							<VerticalAlign>Center</VerticalAlign>
+							<Height>2</Height>
+							<Format>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>ДФ=dd.MM.yy</v8:content>
+								</v8:item>
+							</Format>
+							<ContextMenu name="ДатаКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="24"/>
+						</LabelField>
+					</ChildItems>
+				</ColumnGroup>
+				<ColumnGroup name="ГруппаОР" id="58">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа ОР</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа ОР</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ГруппаОРРасширеннаяПодсказка" id="59"/>
+					<ChildItems>
+						<LabelField name="ОбъектРемонта" id="50">
+							<DataPath>Список.ОбъектРемонта</DataPath>
+							<VerticalAlign>Center</VerticalAlign>
+							<Height>2</Height>
+							<ContextMenu name="ОбъектРемонтаКонтекстноеМеню" id="51"/>
+							<ExtendedTooltip name="ОбъектРемонтаРасширеннаяПодсказка" id="52"/>
+						</LabelField>
+						<LabelField name="ОтказавшийЭлемент" id="53">
+							<DataPath>Список.ОтказавшийЭлемент</DataPath>
+							<VerticalAlign>Center</VerticalAlign>
+							<Height>2</Height>
+							<ContextMenu name="ОтказавшийЭлементКонтекстноеМеню" id="54"/>
+							<ExtendedTooltip name="ОтказавшийЭлементРасширеннаяПодсказка" id="55"/>
+						</LabelField>
+						<LabelField name="Статус" id="60">
+							<DataPath>Список.Статус</DataPath>
+							<ReadOnly>true</ReadOnly>
+							<ContextMenu name="СтатусКонтекстноеМеню" id="61"/>
+							<ExtendedTooltip name="СтатусРасширеннаяПодсказка" id="62"/>
+						</LabelField>
+					</ChildItems>
+				</ColumnGroup>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<UseAlways>
+				<Field>Список.Проведен</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	Документмп_ВыявленныеДефекты.Ссылка,
+	Документмп_ВыявленныеДефекты.ПометкаУдаления,
+	Документмп_ВыявленныеДефекты.Номер,
+	Документмп_ВыявленныеДефекты.Дата,
+	Документмп_ВыявленныеДефекты.Проведен,
+	Документмп_ВыявленныеДефекты.ВидДефекта,
+	Документмп_ВыявленныеДефекты.ДатаОбнаружения,
+	Документмп_ВыявленныеДефекты.ДефектID,
+	Документмп_ВыявленныеДефекты.ДефектВыявленВПроцессе,
+	Документмп_ВыявленныеДефекты.ДефектОписание,
+	Документмп_ВыявленныеДефекты.ДефектПричина,
+	Документмп_ВыявленныеДефекты.ДокументОснование,
+	Документмп_ВыявленныеДефекты.Комментарий,
+	Документмп_ВыявленныеДефекты.КритичностьДефекта,
+	Документмп_ВыявленныеДефекты.НаправлениеНаУстранение,
+	Документмп_ВыявленныеДефекты.НомерВБазеТОиР,
+	Документмп_ВыявленныеДефекты.ОбъектРемонта,
+	Документмп_ВыявленныеДефекты.Организация,
+	Документмп_ВыявленныеДефекты.Ответственный,
+	Документмп_ВыявленныеДефекты.ОтказавшийЭлемент,
+	Документмп_ВыявленныеДефекты.Передан,
+	Документмп_ВыявленныеДефекты.Подразделение,
+	Документмп_ВыявленныеДефекты.ПодразделениеИсполнитель,
+	Документмп_ВыявленныеДефекты.ПоследствияДефекта,
+	Документмп_ВыявленныеДефекты.Тестовый,
+	Документмп_ВыявленныеДефекты.ТиповойДефект,
+	Документмп_ВыявленныеДефекты.НазначитьЗаявку,
+	Документмп_ВыявленныеДефекты.Высота,
+	Документмп_ВыявленныеДефекты.Долгота,
+	Документмп_ВыявленныеДефекты.Широта,
+	Документмп_ВыявленныеДефекты.Статус,
+	Документмп_ВыявленныеДефекты.Файлы,
+	Документмп_ВыявленныеДефекты.МоментВремени,
+	мп_ВсеДокументы.ДоступЗапрещен КАК ДоступЗапрещен
+ИЗ
+	Документ.мп_ВыявленныеДефекты КАК Документмп_ВыявленныеДефекты
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ РегистрСведений.мп_ВсеДокументы КАК мп_ВсеДокументы
+		ПО Документмп_ВыявленныеДефекты.Ссылка = мп_ВсеДокументы.Документ
+ГДЕ
+	мп_ВсеДокументы.Пользователь = &amp;ТекущийПользователь</QueryText>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ссылка</dcssch:dataPath>
+					<dcssch:field>Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Номер</dcssch:dataPath>
+					<dcssch:field>Номер</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДефектID</dcssch:dataPath>
+					<dcssch:field>ДефектID</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Файлы.РасширениеБезТочки</dcssch:dataPath>
+					<dcssch:field>Файлы.РасширениеБезТочки</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Проведен</dcssch:dataPath>
+					<dcssch:field>Проведен</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПометкаУдаления</dcssch:dataPath>
+					<dcssch:field>ПометкаУдаления</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Дата</dcssch:dataPath>
+					<dcssch:field>Дата</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОбъектРемонта</dcssch:dataPath>
+					<dcssch:field>ОбъектРемонта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВидДефекта</dcssch:dataPath>
+					<dcssch:field>ВидДефекта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДатаОбнаружения</dcssch:dataPath>
+					<dcssch:field>ДатаОбнаружения</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДефектВыявленВПроцессе</dcssch:dataPath>
+					<dcssch:field>ДефектВыявленВПроцессе</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДефектОписание</dcssch:dataPath>
+					<dcssch:field>ДефектОписание</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Статус</dcssch:dataPath>
+					<dcssch:field>Статус</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДокументОснование</dcssch:dataPath>
+					<dcssch:field>ДокументОснование</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДефектПричина</dcssch:dataPath>
+					<dcssch:field>ДефектПричина</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Комментарий</dcssch:dataPath>
+					<dcssch:field>Комментарий</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>КритичностьДефекта</dcssch:dataPath>
+					<dcssch:field>КритичностьДефекта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НаправлениеНаУстранение</dcssch:dataPath>
+					<dcssch:field>НаправлениеНаУстранение</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Подразделение</dcssch:dataPath>
+					<dcssch:field>Подразделение</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НомерВБазеТОиР</dcssch:dataPath>
+					<dcssch:field>НомерВБазеТОиР</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Организация</dcssch:dataPath>
+					<dcssch:field>Организация</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ответственный</dcssch:dataPath>
+					<dcssch:field>Ответственный</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОтказавшийЭлемент</dcssch:dataPath>
+					<dcssch:field>ОтказавшийЭлемент</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Передан</dcssch:dataPath>
+					<dcssch:field>Передан</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПодразделениеИсполнитель</dcssch:dataPath>
+					<dcssch:field>ПодразделениеИсполнитель</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПоследствияДефекта</dcssch:dataPath>
+					<dcssch:field>ПоследствияДефекта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Файлы.Комментарий</dcssch:dataPath>
+					<dcssch:field>Файлы.Комментарий</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Тестовый</dcssch:dataPath>
+					<dcssch:field>Тестовый</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Файлы.Ссылка</dcssch:dataPath>
+					<dcssch:field>Файлы.Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТиповойДефект</dcssch:dataPath>
+					<dcssch:field>ТиповойДефект</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НазначитьЗаявку</dcssch:dataPath>
+					<dcssch:field>НазначитьЗаявку</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Высота</dcssch:dataPath>
+					<dcssch:field>Высота</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МоментВремени</dcssch:dataPath>
+					<dcssch:field>МоментВремени</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Долгота</dcssch:dataPath>
+					<dcssch:field>Долгота</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Широта</dcssch:dataPath>
+					<dcssch:field>Широта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Файлы.НомерСтроки</dcssch:dataPath>
+					<dcssch:field>Файлы.НомерСтроки</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Файлы.СсылкаНаФайл</dcssch:dataPath>
+					<dcssch:field>Файлы.СсылкаНаФайл</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Файлы.Адрес</dcssch:dataPath>
+					<dcssch:field>Файлы.Адрес</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldNestedDataSet">
+					<dcssch:dataPath>Файлы</dcssch:dataPath>
+					<dcssch:field>Файлы</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДоступЗапрещен</dcssch:dataPath>
+					<dcssch:field>ДоступЗапрещен</dcssch:field>
+				</Field>
+				<Parameter>
+					<dcssch:name>ТекущийПользователь</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текущий пользователь</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:valueType>
+						<v8:Type>cfg:CatalogRef.мп_УчётныеЗаписи</v8:Type>
+					</dcssch:valueType>
+					<dcssch:value xsi:nil="true"/>
+					<dcssch:useRestriction>true</dcssch:useRestriction>
+				</Parameter>
+				<MainTable>Document.мп_ВыявленныеДефекты</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+		<ConditionalAppearance>
+			<dcsset:item>
+				<dcsset:selection>
+					<dcsset:item>
+						<dcsset:field>Статус</dcsset:field>
+					</dcsset:item>
+				</dcsset:selection>
+				<dcsset:filter>
+					<dcsset:item xsi:type="dcsset:FilterItemGroup">
+						<dcsset:groupType>OrGroup</dcsset:groupType>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Список.Передан</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:boolean">false</dcsset:right>
+						</dcsset:item>
+						<dcsset:item xsi:type="dcsset:FilterItemComparison">
+							<dcsset:left xsi:type="dcscor:Field">Список.ПометкаУдаления</dcsset:left>
+							<dcsset:comparisonType>Equal</dcsset:comparisonType>
+							<dcsset:right xsi:type="xs:boolean">true</dcsset:right>
+						</dcsset:item>
+					</dcsset:item>
+				</dcsset:filter>
+				<dcsset:appearance>
+					<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+						<dcscor:parameter>ЦветТекста</dcscor:parameter>
+						<dcscor:value xsi:type="v8ui:Color">#8D8D8D</dcscor:value>
+					</dcscor:item>
+				</dcsset:appearance>
+			</dcsset:item>
+		</ConditionalAppearance>
+	</Attributes>
+	<Commands>
+		<Command name="ОРСНезакрытымиДефектами" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОРСНезакрытыми дефектами</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОРСНезакрытыми дефектами</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОРСНезакрытымиДефектами</Action>
+		</Command>
+		<Command name="ОбновитьСтатусы" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить статусы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить статусы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОбновитьСтатусы</Action>
+		</Command>
+	</Commands>
+</Form>

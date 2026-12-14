@@ -1,0 +1,222 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTitle>false</AutoTitle>
+	<CommandSet>
+		<ExcludedCommand>Abort</ExcludedCommand>
+		<ExcludedCommand>Cancel</ExcludedCommand>
+		<ExcludedCommand>CustomizeForm</ExcludedCommand>
+		<ExcludedCommand>Help</ExcludedCommand>
+		<ExcludedCommand>Ignore</ExcludedCommand>
+		<ExcludedCommand>No</ExcludedCommand>
+		<ExcludedCommand>OK</ExcludedCommand>
+		<ExcludedCommand>OpenFromMainServer</ExcludedCommand>
+		<ExcludedCommand>OpenFromStandaloneServer</ExcludedCommand>
+		<ExcludedCommand>RestoreValues</ExcludedCommand>
+		<ExcludedCommand>Retry</ExcludedCommand>
+		<ExcludedCommand>SaveValues</ExcludedCommand>
+		<ExcludedCommand>Yes</ExcludedCommand>
+	</CommandSet>
+	<ShowTitle>false</ShowTitle>
+	<ShowCloseButton>false</ShowCloseButton>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаЗакрыть" id="19">
+				<Type>CommandBarButton</Type>
+				<Visible>false</Visible>
+				<Enabled>false</Enabled>
+				<CommandName>Form.StandardCommand.Close</CommandName>
+				<ExtendedTooltip name="ФормаЗакрытьРасширеннаяПодсказка" id="20"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="BeforeClose">ПередЗакрытием</Event>
+		<Event name="OnClose">ПриЗакрытии</Event>
+	</Events>
+	<ChildItems>
+		<LabelDecoration name="ДекорацияОтступВверху" id="11">
+			<Visible>false</Visible>
+			<VerticalStretch>true</VerticalStretch>
+			<ContextMenu name="ДекорацияОтступВверхуКонтекстноеМеню" id="12"/>
+			<ExtendedTooltip name="ДекорацияОтступВверхуРасширеннаяПодсказка" id="13"/>
+		</LabelDecoration>
+		<LabelDecoration name="ДекорацияОтступВнизу" id="8">
+			<Visible>false</Visible>
+			<VerticalStretch>true</VerticalStretch>
+			<ContextMenu name="ДекорацияОтступВнизуКонтекстноеМеню" id="9"/>
+			<ExtendedTooltip name="ДекорацияОтступВнизуРасширеннаяПодсказка" id="10"/>
+		</LabelDecoration>
+		<UsualGroup name="ГруппаВходВСистему" id="14">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа вход в систему</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа вход в систему</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Height>500</Height>
+			<HorizontalStretch>true</HorizontalStretch>
+			<VerticalStretch>true</VerticalStretch>
+			<GroupVerticalAlign>Center</GroupVerticalAlign>
+			<Group>Vertical</Group>
+			<VerticalSpacing>Single</VerticalSpacing>
+			<VerticalAlign>Center</VerticalAlign>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<BackColor>#FEFEFE</BackColor>
+			<ExtendedTooltip name="ГруппаВходВСистемуРасширеннаяПодсказка" id="15"/>
+			<ChildItems>
+				<Button name="ВойтиКакПользователь" id="1">
+					<Type>UsualButton</Type>
+					<Height>3</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+					<CommandName>Form.Command.ВойтиКакПользователь</CommandName>
+					<TextColor>style:ЦветТекстаКнопкиОбщий</TextColor>
+					<BackColor>style:ЦветКнопкиОсновной</BackColor>
+					<BorderColor>style:ЦветРамкиКнопкиОбщий</BorderColor>
+					<Font ref="style:ШрифтКнопки" kind="StyleItem"/>
+					<ToolTipRepresentation>None</ToolTipRepresentation>
+					<Shape>Oval</Shape>
+					<ExtendedTooltip name="ВойтиКакПользовательРасширеннаяПодсказка" id="2">
+						<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+						<Title formatted="false">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Пользователям 1С:ТОИР доступны все возможности приложения.</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
+				</Button>
+				<Button name="ВойтиПоQRКоду" id="21">
+					<Type>UsualButton</Type>
+					<Height>3</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+					<CommandName>Form.Command.ВойтиПоQRКоду</CommandName>
+					<TextColor>style:ЦветТекстаКнопкиОбщий</TextColor>
+					<BackColor>style:ЦветКнопкиОсновной</BackColor>
+					<BorderColor>style:ЦветРамкиКнопкиОбщий</BorderColor>
+					<Font ref="style:ШрифтКнопки" kind="StyleItem"/>
+					<ToolTipRepresentation>None</ToolTipRepresentation>
+					<Shape>Oval</Shape>
+					<ExtendedTooltip name="ВойтиПоQRКодуРасширеннаяПодсказка" id="22"/>
+				</Button>
+				<LabelDecoration name="ДекорацияОтступ" id="5">
+					<Visible>false</Visible>
+					<Height>1</Height>
+					<ContextMenu name="ДекорацияОтступКонтекстноеМеню" id="6"/>
+					<ExtendedTooltip name="ДекорацияОтступРасширеннаяПодсказка" id="7"/>
+				</LabelDecoration>
+				<Button name="ВойтиКакГость" id="3">
+					<Type>UsualButton</Type>
+					<Visible>false</Visible>
+					<Height>3</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+					<CommandName>Form.Command.ВойтиКакГость</CommandName>
+					<TextColor>web:Black</TextColor>
+					<BackColor>style:AuxiliaryNavigationColor</BackColor>
+					<BorderColor>#F2F2F2</BorderColor>
+					<Font ref="sys:DefaultGUIFont" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+					<ToolTipRepresentation>ShowBottom</ToolTipRepresentation>
+					<ExtendedTooltip name="ВойтиКакГостьРасширеннаяПодсказка" id="4">
+						<HorizontalStretch>true</HorizontalStretch>
+						<Font ref="sys:DefaultGUIFont" height="10" kind="WindowsFont"/>
+						<Title formatted="true">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Используйте гостевой вход только в ознакомительных целях до начала настоящей работы. 
+
+Гости не могу выполнить обмен данными. &lt;color #FF0000&gt;Все данные, введенные Гостем, будут удалены при входе под пользователем 1С:ТОИР и выполнении первого  обмена&lt;/&gt;.</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
+				</Button>
+				<LabelDecoration name="ДекорацияПояснение" id="16">
+					<Visible>false</Visible>
+					<HorizontalStretch>true</HorizontalStretch>
+					<Font ref="sys:DefaultGUIFont" height="10" kind="WindowsFont"/>
+					<Title formatted="true">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;fontsize 10&gt;Используйте гостевой вход только в ознакомительных целях до начала настоящей работы. &lt;/&gt;
+&lt;fontsize 10&gt;&lt;/&gt;
+&lt;fontsize 10&gt;Гости не могу выполнить обмен данными. &lt;color #ff0000&gt;Все данные, введенные Гостем, будут удалены при входе под пользователем 1С:ТОИР и выполнении первого  обмена&lt;/&gt;.&lt;/&gt;</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДекорацияПояснениеКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ДекорацияПояснениеРасширеннаяПодсказка" id="18"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="МастерНастройкиЗавершен" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Мастер настройки завершен</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ВойтиКакПользователь" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Войти как пользователь 1С:ТОИР</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Войти как пользователь</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВойтиКакПользователь</Action>
+		</Command>
+		<Command name="ВойтиКакГость" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Войти как Гость</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Войти как гость</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВойтиКакГость</Action>
+		</Command>
+		<Command name="ВойтиПоQRКоду" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Войти по QR-коду</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Войти по QRКоду</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ВойтиПоQRКоду</Action>
+		</Command>
+	</Commands>
+</Form>

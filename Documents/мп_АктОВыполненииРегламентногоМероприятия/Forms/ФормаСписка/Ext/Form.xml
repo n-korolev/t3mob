@@ -1,0 +1,432 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Акты о выполнении регламентного мероприятия</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<CommandBarLocation>Top</CommandBarLocation>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаСоздать" id="22">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Item.Список.StandardCommand.Create</CommandName>
+				<ExtendedTooltip name="ФормаСоздатьРасширеннаяПодсказка" id="23"/>
+			</Button>
+			<Button name="ФормаПоказатьМножественноеВыделение" id="35">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Item.Список.StandardCommand.ShowMultipleSelection</CommandName>
+				<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+				<ExtendedTooltip name="ФормаПоказатьМножественноеВыделениеРасширеннаяПодсказка" id="36"/>
+			</Button>
+			<Button name="ФормаОбщаяКомандаПередатьНаСервер" id="37">
+				<Type>CommandBarButton</Type>
+				<CommandName>CommonCommand.ПередатьНаСервер</CommandName>
+				<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Передать все</v8:content>
+					</v8:item>
+				</Title>
+				<LocationInCommandBar>InAdditionalSubmenu</LocationInCommandBar>
+				<ExtendedTooltip name="ФормаОбщаяКомандаПередатьНаСерверРасширеннаяПодсказка" id="38"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="СписокКомпоновщикНастроекПользовательскиеНастройки" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа пользовательских настроек</v8:content>
+				</v8:item>
+			</Title>
+			<VerticalStretch>false</VerticalStretch>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="СписокКомпоновщикНастроекПользовательскиеНастройкиРасширеннаяПодсказка" id="2"/>
+		</UsualGroup>
+		<Table name="Список" id="3">
+			<Representation>List</Representation>
+			<DefaultItem>true</DefaultItem>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
+			<InitialTreeView>ExpandTopLevel</InitialTreeView>
+			<EnableStartDrag>true</EnableStartDrag>
+			<DataPath>Список</DataPath>
+			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+			<CurrentRowUse>SelectionPresentationAndChoice</CurrentRowUse>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<UserSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройки</UserSettingsGroup>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="4">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<Button name="СписокКонтекстноеМенюОбщаяКомандаПередатьНаСервер" id="33">
+						<Type>CommandBarButton</Type>
+						<CommandName>CommonCommand.ПередатьНаСервер</CommandName>
+						<DataPath>Items.Список.CurrentData.Ссылка</DataPath>
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Передать на сервер</v8:content>
+							</v8:item>
+						</Title>
+						<ExtendedTooltip name="СписокКонтекстноеМенюОбщаяКомандаПередатьНаСерверРасширеннаяПодсказка" id="34"/>
+					</Button>
+				</ChildItems>
+			</ContextMenu>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="5">
+				<Autofill>false</Autofill>
+			</AutoCommandBar>
+			<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="6"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="7">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="8"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="9"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="10">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="11"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="12"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="13">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="14"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="15"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<CheckBoxField name="Передан" id="24">
+					<DataPath>Список.Передан</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ПереданКонтекстноеМеню" id="25"/>
+					<ExtendedTooltip name="ПереданРасширеннаяПодсказка" id="26"/>
+				</CheckBoxField>
+				<LabelField name="Дата" id="16">
+					<DataPath>Список.Дата</DataPath>
+					<DefaultItem>true</DefaultItem>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="18"/>
+				</LabelField>
+				<LabelField name="ОбъектРемонта" id="27">
+					<DataPath>Список.ОбъектРемонта</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Маршрут обхода</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ОбъектРемонтаКонтекстноеМеню" id="28"/>
+					<ExtendedTooltip name="ОбъектРемонтаРасширеннаяПодсказка" id="29"/>
+				</LabelField>
+				<LabelField name="ВидРемонта" id="30">
+					<DataPath>Список.ВидРемонта</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид мероприятия</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ВидРемонтаКонтекстноеМеню" id="31"/>
+					<ExtendedTooltip name="ВидРемонтаРасширеннаяПодсказка" id="32"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<UseAlways>
+				<Field>Список.ПометкаУдаления</Field>
+				<Field>Список.Проведен</Field>
+				<Field>Список.Ссылка</Field>
+			</UseAlways>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+		Документмп_АктОВыполненииРегламентногоМероприятия.Ссылка,
+	Документмп_АктОВыполненииРегламентногоМероприятия.ПометкаУдаления,
+	Документмп_АктОВыполненииРегламентногоМероприятия.Номер,
+	Документмп_АктОВыполненииРегламентногоМероприятия.Дата,
+	Документмп_АктОВыполненииРегламентногоМероприятия.Проведен,
+	Документмп_АктОВыполненииРегламентногоМероприятия.Передан,
+	Документмп_АктОВыполненииРегламентногоМероприятия.НомерВБазеТОиР,
+	Документмп_АктОВыполненииРегламентногоМероприятия.УИДНарядаВБазеТОиР,
+	Документмп_АктОВыполненииРегламентногоМероприятия.Подразделение,
+	Документмп_АктОВыполненииРегламентногоМероприятия.Организация,
+	Документмп_АктОВыполненииРегламентногоМероприятия.ID,
+	Документмп_АктОВыполненииРегламентногоМероприятия.ОбъектРемонта,
+	Документмп_АктОВыполненииРегламентногоМероприятия.ВидРемонта,
+	Документмп_АктОВыполненииРегламентногоМероприятия.ДатаНачала,
+	Документмп_АктОВыполненииРегламентногоМероприятия.ДатаОкончания,
+	Документмп_АктОВыполненииРегламентногоМероприятия.ЗавершитьРемонт,
+	Документмп_АктОВыполненииРегламентногоМероприятия.Комментарий,
+	Документмп_АктОВыполненииРегламентногоМероприятия.Ответственный,
+	Документмп_АктОВыполненииРегламентногоМероприятия.Тестовый,
+	Документмп_АктОВыполненииРегламентногоМероприятия.ВремяУстановки,
+	Документмп_АктОВыполненииРегламентногоМероприятия.МероприятияОбъектов,
+	Документмп_АктОВыполненииРегламентногоМероприятия.РемонтныеРаботы,
+	Документмп_АктОВыполненииРегламентногоМероприятия.ТрудовыеЗатраты,
+	Документмп_АктОВыполненииРегламентногоМероприятия.МоментВремени,
+	мп_ВсеДокументы.ДоступЗапрещен КАК ДоступЗапрещен
+ИЗ
+	Документ.мп_АктОВыполненииРегламентногоМероприятия КАК Документмп_АктОВыполненииРегламентногоМероприятия
+		ВНУТРЕННЕЕ СОЕДИНЕНИЕ РегистрСведений.мп_ВсеДокументы КАК мп_ВсеДокументы
+		ПО Документмп_АктОВыполненииРегламентногоМероприятия.Ссылка = мп_ВсеДокументы.Документ
+ГДЕ
+	мп_ВсеДокументы.Пользователь = &amp;ТекущийПользователь</QueryText>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДатаНачала</dcssch:dataPath>
+					<dcssch:field>ДатаНачала</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ссылка</dcssch:dataPath>
+					<dcssch:field>Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Номер</dcssch:dataPath>
+					<dcssch:field>Номер</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>НомерВБазеТОиР</dcssch:dataPath>
+					<dcssch:field>НомерВБазеТОиР</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Подразделение</dcssch:dataPath>
+					<dcssch:field>Подразделение</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Проведен</dcssch:dataPath>
+					<dcssch:field>Проведен</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МероприятияОбъектов.Комментарий</dcssch:dataPath>
+					<dcssch:field>МероприятияОбъектов.Комментарий</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ПометкаУдаления</dcssch:dataPath>
+					<dcssch:field>ПометкаУдаления</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>УИДНарядаВБазеТОиР</dcssch:dataPath>
+					<dcssch:field>УИДНарядаВБазеТОиР</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТрудовыеЗатраты.ID</dcssch:dataPath>
+					<dcssch:field>ТрудовыеЗатраты.ID</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Дата</dcssch:dataPath>
+					<dcssch:field>Дата</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РемонтныеРаботы.ID_ПараллельнойОперации</dcssch:dataPath>
+					<dcssch:field>РемонтныеРаботы.ID_ПараллельнойОперации</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Передан</dcssch:dataPath>
+					<dcssch:field>Передан</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Организация</dcssch:dataPath>
+					<dcssch:field>Организация</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Ответственный</dcssch:dataPath>
+					<dcssch:field>Ответственный</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ID</dcssch:dataPath>
+					<dcssch:field>ID</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МероприятияОбъектов.Выполнено</dcssch:dataPath>
+					<dcssch:field>МероприятияОбъектов.Выполнено</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ОбъектРемонта</dcssch:dataPath>
+					<dcssch:field>ОбъектРемонта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РемонтныеРаботы.Картинка</dcssch:dataPath>
+					<dcssch:field>РемонтныеРаботы.Картинка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВидРемонта</dcssch:dataPath>
+					<dcssch:field>ВидРемонта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldNestedDataSet">
+					<dcssch:dataPath>МероприятияОбъектов</dcssch:dataPath>
+					<dcssch:field>МероприятияОбъектов</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДатаОкончания</dcssch:dataPath>
+					<dcssch:field>ДатаОкончания</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РемонтныеРаботы.Ссылка</dcssch:dataPath>
+					<dcssch:field>РемонтныеРаботы.Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ЗавершитьРемонт</dcssch:dataPath>
+					<dcssch:field>ЗавершитьРемонт</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Комментарий</dcssch:dataPath>
+					<dcssch:field>Комментарий</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТрудовыеЗатраты.ДатаНачала</dcssch:dataPath>
+					<dcssch:field>ТрудовыеЗатраты.ДатаНачала</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РемонтныеРаботы.ID</dcssch:dataPath>
+					<dcssch:field>РемонтныеРаботы.ID</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>Тестовый</dcssch:dataPath>
+					<dcssch:field>Тестовый</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldNestedDataSet">
+					<dcssch:dataPath>РемонтныеРаботы</dcssch:dataPath>
+					<dcssch:field>РемонтныеРаботы</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ВремяУстановки</dcssch:dataPath>
+					<dcssch:field>ВремяУстановки</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МероприятияОбъектов.Ссылка</dcssch:dataPath>
+					<dcssch:field>МероприятияОбъектов.Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МероприятияОбъектов.НомерСтроки</dcssch:dataPath>
+					<dcssch:field>МероприятияОбъектов.НомерСтроки</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТрудовыеЗатраты.Ссылка</dcssch:dataPath>
+					<dcssch:field>ТрудовыеЗатраты.Ссылка</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МероприятияОбъектов.ОбъектРемонта</dcssch:dataPath>
+					<dcssch:field>МероприятияОбъектов.ОбъектРемонта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РемонтныеРаботы.НомерСтроки</dcssch:dataPath>
+					<dcssch:field>РемонтныеРаботы.НомерСтроки</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РемонтныеРаботы.РемонтнаяРабота</dcssch:dataPath>
+					<dcssch:field>РемонтныеРаботы.РемонтнаяРабота</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РемонтныеРаботы.Родитель_ID</dcssch:dataPath>
+					<dcssch:field>РемонтныеРаботы.Родитель_ID</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РемонтныеРаботы.Количество</dcssch:dataPath>
+					<dcssch:field>РемонтныеРаботы.Количество</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>РемонтныеРаботы.ОбъектРемонта</dcssch:dataPath>
+					<dcssch:field>РемонтныеРаботы.ОбъектРемонта</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТрудовыеЗатраты.НомерСтроки</dcssch:dataPath>
+					<dcssch:field>ТрудовыеЗатраты.НомерСтроки</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТрудовыеЗатраты.ДатаОкончания</dcssch:dataPath>
+					<dcssch:field>ТрудовыеЗатраты.ДатаОкончания</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТрудовыеЗатраты.Квалификация</dcssch:dataPath>
+					<dcssch:field>ТрудовыеЗатраты.Квалификация</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТрудовыеЗатраты.Сотрудник</dcssch:dataPath>
+					<dcssch:field>ТрудовыеЗатраты.Сотрудник</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТрудовыеЗатраты.ВремяРаботы</dcssch:dataPath>
+					<dcssch:field>ТрудовыеЗатраты.ВремяРаботы</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldNestedDataSet">
+					<dcssch:dataPath>ТрудовыеЗатраты</dcssch:dataPath>
+					<dcssch:field>ТрудовыеЗатраты</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>МоментВремени</dcssch:dataPath>
+					<dcssch:field>МоментВремени</dcssch:field>
+				</Field>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ДоступЗапрещен</dcssch:dataPath>
+					<dcssch:field>ДоступЗапрещен</dcssch:field>
+				</Field>
+				<Parameter>
+					<dcssch:name>ТекущийПользователь</dcssch:name>
+					<dcssch:title xsi:type="v8:LocalStringType">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текущий пользователь</v8:content>
+						</v8:item>
+					</dcssch:title>
+					<dcssch:valueType>
+						<v8:Type>cfg:CatalogRef.мп_УчётныеЗаписи</v8:Type>
+					</dcssch:valueType>
+					<dcssch:value xsi:nil="true"/>
+					<dcssch:useRestriction>true</dcssch:useRestriction>
+				</Parameter>
+				<MainTable>Document.мп_АктОВыполненииРегламентногоМероприятия</MainTable>
+				<ListSettings>
+					<dcsset:filter>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>dfcece9d-5077-440b-b6b3-45a5cb4538eb</dcsset:userSettingID>
+					</dcsset:filter>
+					<dcsset:order>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>88619765-ccb3-46c6-ac52-38e9c992ebd4</dcsset:userSettingID>
+					</dcsset:order>
+					<dcsset:conditionalAppearance>
+						<dcsset:viewMode>Normal</dcsset:viewMode>
+						<dcsset:userSettingID>b75fecce-942b-4aed-abc9-e6a02e460fb3</dcsset:userSettingID>
+					</dcsset:conditionalAppearance>
+					<dcsset:itemsViewMode>Normal</dcsset:itemsViewMode>
+					<dcsset:itemsUserSettingID>911b6018-f537-43e8-a417-da56b22f9aec</dcsset:itemsUserSettingID>
+				</ListSettings>
+			</Settings>
+		</Attribute>
+	</Attributes>
+</Form>

@@ -1,0 +1,477 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаНачатьПродолжитьОбход" id="67">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Document.мп_НарядНаРегламентноеМероприятие.Command.НачатьПродолжитьОбход</CommandName>
+				<DataPath>Объект.Ref</DataPath>
+				<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+				<ExtendedTooltip name="ФормаНачатьПродолжитьОбходРасширеннаяПодсказка" id="68"/>
+			</Button>
+			<Button name="ФормаПровестиИЗакрыть" id="65">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.StandardCommand.PostAndClose</CommandName>
+				<ExtendedTooltip name="ФормаПровестиИЗакрытьРасширеннаяПодсказка" id="66"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="AfterWrite">ПослеЗаписи</Event>
+		<Event name="NotificationProcessing">ОбработкаОповещения</Event>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="69">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ОБЩЕЕ</v8:content>
+				</v8:item>
+			</Title>
+			<TitleTextColor>#8D8D8D</TitleTextColor>
+			<TitleFont ref="sys:DefaultGUIFont" height="10" bold="false" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа шапка</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>NormalSeparation</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="70"/>
+			<ChildItems>
+				<InputField name="Номер" id="1">
+					<DataPath>Объект.Number</DataPath>
+					<Visible>false</Visible>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+				</InputField>
+				<InputField name="Дата" id="4">
+					<DataPath>Объект.Date</DataPath>
+					<Visible>false</Visible>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата документа</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<HorizontalAlign>Right</HorizontalAlign>
+					<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+					<EditMode>EnterOnInput</EditMode>
+					<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+				</InputField>
+				<InputField name="НомерДата" id="86">
+					<DataPath>НомерДата</DataPath>
+					<ReadOnly>true</ReadOnly>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Документ</v8:content>
+						</v8:item>
+					</Title>
+					<TitleTextColor>web:DarkGray</TitleTextColor>
+					<TitleLocation>Top</TitleLocation>
+					<HorizontalAlign>Right</HorizontalAlign>
+					<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+					<ChoiceButton>false</ChoiceButton>
+					<ClearButton>false</ClearButton>
+					<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+					<ContextMenu name="НомерДатаКонтекстноеМеню" id="87"/>
+					<ExtendedTooltip name="НомерДатаРасширеннаяПодсказка" id="88"/>
+				</InputField>
+				<InputField name="Подразделение" id="13">
+					<DataPath>Объект.Подразделение</DataPath>
+					<TitleTextColor>web:DarkGray</TitleTextColor>
+					<TitleLocation>Top</TitleLocation>
+					<HorizontalAlign>Right</HorizontalAlign>
+					<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+					<EditMode>EnterOnInput</EditMode>
+					<MultiLine>true</MultiLine>
+					<ClearButton>true</ClearButton>
+					<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+					<AutoCorrectionOnTextInput>DontUse</AutoCorrectionOnTextInput>
+					<SpellCheckingOnTextInput>DontUse</SpellCheckingOnTextInput>
+					<ContextMenu name="ПодразделениеКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ПодразделениеРасширеннаяПодсказка" id="15"/>
+				</InputField>
+				<InputField name="Организация" id="10">
+					<DataPath>Объект.Организация</DataPath>
+					<TitleTextColor>web:DarkGray</TitleTextColor>
+					<TitleLocation>Top</TitleLocation>
+					<HorizontalAlign>Right</HorizontalAlign>
+					<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+					<EditMode>EnterOnInput</EditMode>
+					<ClearButton>true</ClearButton>
+					<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="12"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаОсновное" id="71">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ДАННЫЕ РЕМОНТА</v8:content>
+				</v8:item>
+			</Title>
+			<TitleTextColor>#8D8D8D</TitleTextColor>
+			<TitleFont ref="sys:DefaultGUIFont" height="10" kind="WindowsFont"/>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа основное</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>NormalSeparation</Representation>
+			<ExtendedTooltip name="ГруппаОсновноеРасширеннаяПодсказка" id="72"/>
+			<ChildItems>
+				<InputField name="СписокОбъектов" id="19">
+					<DataPath>Объект.СписокОбъектов</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Маршрут обхода</v8:content>
+						</v8:item>
+					</Title>
+					<TitleTextColor>web:DarkGray</TitleTextColor>
+					<TitleFont ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+					<TitleLocation>Top</TitleLocation>
+					<HorizontalAlign>Right</HorizontalAlign>
+					<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+					<EditMode>EnterOnInput</EditMode>
+					<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+					<ContextMenu name="СписокОбъектовКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="СписокОбъектовРасширеннаяПодсказка" id="21"/>
+				</InputField>
+				<InputField name="ВидРемонта" id="22">
+					<DataPath>Объект.ВидРемонта</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид мероприятия</v8:content>
+						</v8:item>
+					</Title>
+					<TitleTextColor>web:DarkGray</TitleTextColor>
+					<TitleFont ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+					<TitleLocation>Top</TitleLocation>
+					<HorizontalAlign>Right</HorizontalAlign>
+					<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+					<EditMode>EnterOnInput</EditMode>
+					<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+					<ContextMenu name="ВидРемонтаКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="ВидРемонтаРасширеннаяПодсказка" id="24"/>
+				</InputField>
+				<UsualGroup name="ГруппаДатыРемонта" id="73">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа даты ремонта</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа даты ремонта</v8:content>
+						</v8:item>
+					</ToolTip>
+					<HorizontalStretch>true</HorizontalStretch>
+					<Group>Vertical</Group>
+					<Behavior>Usual</Behavior>
+					<Representation>None</Representation>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="ГруппаДатыРемонтаРасширеннаяПодсказка" id="74"/>
+					<ChildItems>
+						<InputField name="ДатаНачала" id="25">
+							<DataPath>Объект.ДатаНачала</DataPath>
+							<TitleTextColor>web:DarkGray</TitleTextColor>
+							<TitleFont ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+							<HorizontalAlign>Right</HorizontalAlign>
+							<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+							<EditMode>EnterOnInput</EditMode>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+							<ContextMenu name="ДатаНачалаКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="ДатаНачалаРасширеннаяПодсказка" id="27"/>
+						</InputField>
+						<InputField name="ДатаОкончания" id="28">
+							<DataPath>Объект.ДатаОкончания</DataPath>
+							<TitleTextColor>web:DarkGray</TitleTextColor>
+							<TitleFont ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+							<HorizontalAlign>Right</HorizontalAlign>
+							<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+							<EditMode>EnterOnInput</EditMode>
+							<HorizontalStretch>true</HorizontalStretch>
+							<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+							<ContextMenu name="ДатаОкончанияКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="ДатаОкончанияРасширеннаяПодсказка" id="30"/>
+						</InputField>
+					</ChildItems>
+				</UsualGroup>
+				<CheckBoxField name="ОпаснаяРабота" id="31">
+					<DataPath>Объект.ОпаснаяРабота</DataPath>
+					<Visible>false</Visible>
+					<TitleTextColor>web:DarkGray</TitleTextColor>
+					<TitleFont ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+					<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Tumbler</CheckBoxType>
+					<ContextMenu name="ОпаснаяРаботаКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="ОпаснаяРаботаРасширеннаяПодсказка" id="33"/>
+				</CheckBoxField>
+				<InputField name="МестоПроведенияРабот" id="34">
+					<DataPath>Объект.МестоПроведенияРабот</DataPath>
+					<Visible>false</Visible>
+					<TitleTextColor>web:DarkGray</TitleTextColor>
+					<TitleFont ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+					<TitleLocation>Top</TitleLocation>
+					<EditMode>EnterOnInput</EditMode>
+					<ClearButton>true</ClearButton>
+					<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+					<ContextMenu name="МестоПроведенияРаботКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="МестоПроведенияРаботРасширеннаяПодсказка" id="36"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаРемРаботы" id="81">
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа рем работы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<HorizontalStretch>true</HorizontalStretch>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаРемРаботыРасширеннаяПодсказка" id="82"/>
+			<ChildItems>
+				<LabelDecoration name="ДекорацияЗаголовокРемРаботы" id="83">
+					<Visible>false</Visible>
+					<TextColor>#8D8D8D</TextColor>
+					<Font ref="sys:DefaultGUIFont" height="10" bold="false" italic="false" underline="false" strikeout="false" kind="WindowsFont"/>
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>РЕМОНТНЫЕ РАБОТЫ</v8:content>
+						</v8:item>
+					</Title>
+					<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+					<HorizontalAlign>Right</HorizontalAlign>
+					<ContextMenu name="ДекорацияЗаголовокРемРаботыКонтекстноеМеню" id="84"/>
+					<ExtendedTooltip name="ДекорацияЗаголовокРемРаботыРасширеннаяПодсказка" id="85"/>
+				</LabelDecoration>
+				<Button name="ОткрытьРемонтныеРаботы" id="79">
+					<Type>UsualButton</Type>
+					<Representation>Text</Representation>
+					<Height>2</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<GroupHorizontalAlign>Center</GroupHorizontalAlign>
+					<CommandName>Form.Command.ОткрытьРемонтныеРаботы</CommandName>
+					<TextColor>style:ЦветТекстаКнопкиОбщий</TextColor>
+					<BackColor>style:ЦветКнопкиОсновной</BackColor>
+					<BorderColor>style:ЦветРамкиКнопкиОбщий</BorderColor>
+					<Font ref="style:ШрифтКнопки" kind="StyleItem"/>
+					<Picture>
+						<xr:Ref>StdPicture.MoveRight</xr:Ref>
+						<xr:LoadTransparent>true</xr:LoadTransparent>
+					</Picture>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ремонтные работы</v8:content>
+						</v8:item>
+					</Title>
+					<Shape>Oval</Shape>
+					<ExtendedTooltip name="ОткрытьРемонтныеРаботыРасширеннаяПодсказка" id="80"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаПрочее" id="89">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>ПРОЧЕЕ</v8:content>
+				</v8:item>
+			</Title>
+			<TitleTextColor>#8D8D8D</TitleTextColor>
+			<TitleFont ref="sys:DefaultGUIFont" height="10" kind="WindowsFont"/>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Группа прочее</v8:content>
+				</v8:item>
+			</ToolTip>
+			<HorizontalStretch>true</HorizontalStretch>
+			<Group>Vertical</Group>
+			<Behavior>Usual</Behavior>
+			<Representation>NormalSeparation</Representation>
+			<ExtendedTooltip name="ГруппаПрочееРасширеннаяПодсказка" id="90"/>
+			<ChildItems>
+				<InputField name="Комментарий" id="91">
+					<DataPath>Объект.Комментарий</DataPath>
+					<TitleTextColor>web:DarkGray</TitleTextColor>
+					<TitleLocation>Top</TitleLocation>
+					<HorizontalAlign>Right</HorizontalAlign>
+					<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+					<HorizontalStretch>true</HorizontalStretch>
+					<MultiLine>true</MultiLine>
+					<Font ref="style:NormalTextFont" height="8" kind="StyleItem"/>
+					<ContextMenu name="КомментарийКонтекстноеМеню" id="92"/>
+					<ExtendedTooltip name="КомментарийРасширеннаяПодсказка" id="93"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.мп_НарядНаРегламентноеМероприятие</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+		<Attribute name="НомерДата" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Номер дата</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДеревоРемонтныхРабот" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Дерево ремонтных работ</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTree</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="РемонтнаяРабота" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ремонтная работа</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>cfg:CatalogRef.мп_ТехнологическиеОперации</v8:Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:Type>cfg:CatalogRef.мп_ИдентификаторыТехКарт</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Картинка" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Картинка</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="ID" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ID</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>36</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Количество" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Количество</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>15</v8:Digits>
+							<v8:FractionDigits>3</v8:FractionDigits>
+							<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОткрытьРемонтныеРаботы" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть ремонтные работы</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть ремонтные работы</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьРемонтныеРаботы</Action>
+		</Command>
+	</Commands>
+	<CommandInterface>
+		<NavigationPanel>
+			<Item>
+				<Command>InformationRegister.мп_ВсеДокументы.StandardCommand.OpenByValue.Документ</Command>
+				<Type>Auto</Type>
+				<CommandGroup>FormNavigationPanelGoTo</CommandGroup>
+				<DefaultVisible>false</DefaultVisible>
+				<Visible>
+					<xr:Common>false</xr:Common>
+				</Visible>
+			</Item>
+		</NavigationPanel>
+	</CommandInterface>
+</Form>

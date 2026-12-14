@@ -1,0 +1,527 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<dataSource>
+		<name>ИсточникДанных1</name>
+		<dataSourceType>Local</dataSourceType>
+	</dataSource>
+	<dataSet xsi:type="DataSetQuery">
+		<name>НаборДанных1</name>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Комментарий</dataPath>
+			<field>Комментарий</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Номер</dataPath>
+			<field>Номер</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаНачала</dataPath>
+			<field>ДатаНачала</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Дата</dataPath>
+			<field>Дата</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Подразделение</dataPath>
+			<field>Подразделение</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОписаниеРемонта</dataPath>
+			<field>ОписаниеРемонта</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Организация</dataPath>
+			<field>Организация</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ОбъектРемонта</dataPath>
+			<field>ОбъектРемонта</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ПриоритетОР</dataPath>
+			<field>ПриоритетОР</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Критичность ОР</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаОкончания</dataPath>
+			<field>ДатаОкончания</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидРемонта</dataPath>
+			<field>ВидРемонта</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДатаИнцидента</dataPath>
+			<field>ДатаИнцидента</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КонтактноеЛицоИнициатора</dataPath>
+			<field>КонтактноеЛицоИнициатора</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ДефектОписание</dataPath>
+			<field>ДефектОписание</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>КритичностьДефекта</dataPath>
+			<field>КритичностьДефекта</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>УдаленностьОР</dataPath>
+			<field>УдаленностьОР</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удаленность ОР</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>НаименованиеОР</dataPath>
+			<field>НаименованиеОР</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Наименование ОР</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Широта</dataPath>
+			<field>Широта</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Широта</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Долгота</dataPath>
+			<field>Долгота</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Долгота</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Ссылка</dataPath>
+			<field>Ссылка</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>Высота</dataPath>
+			<field>Высота</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Высота</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СтатусЗаявки</dataPath>
+			<field>СтатусЗаявки</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус заявки</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>СтатусВФильтре</dataPath>
+			<field>СтатусВФильтре</field>
+			<title xsi:type="v8:LocalStringType">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус в фильтре</v8:content>
+				</v8:item>
+			</title>
+		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ
+	мп_ЗаявкаНаРемонт.Номер КАК Номер,
+	ВЫБОР
+		КОГДА мп_ЗаявкаНаРемонт.Высота = 0
+				И мп_ЗаявкаНаРемонт.Долгота = 0
+				И мп_ЗаявкаНаРемонт.Широта = 0
+			ТОГДА мп_ЗаявкаНаРемонт.ОбъектРемонта.Широта
+		ИНАЧЕ мп_ЗаявкаНаРемонт.Широта
+	КОНЕЦ КАК Широта, 
+	ВЫБОР
+		КОГДА мп_ЗаявкаНаРемонт.Высота = 0
+				И мп_ЗаявкаНаРемонт.Долгота = 0
+				И мп_ЗаявкаНаРемонт.Широта = 0
+			ТОГДА мп_ЗаявкаНаРемонт.ОбъектРемонта.Долгота
+		ИНАЧЕ мп_ЗаявкаНаРемонт.Долгота
+	КОНЕЦ КАК Долгота,
+	ВЫБОР
+		КОГДА мп_ЗаявкаНаРемонт.Высота = 0
+				И мп_ЗаявкаНаРемонт.Долгота = 0
+				И мп_ЗаявкаНаРемонт.Широта = 0
+			ТОГДА мп_ЗаявкаНаРемонт.ОбъектРемонта.Высота
+		ИНАЧЕ мп_ЗаявкаНаРемонт.Высота
+	КОНЕЦ КАК Высота,
+	мп_ЗаявкаНаРемонт.ОбъектРемонта.Наименование КАК НаименованиеОР,
+	мп_ЗаявкаНаРемонт.Ссылка КАК Ссылка,
+	мп_ЗаявкаНаРемонт.УИДДокументаВБазеТОиР КАК IDЗаявки,
+	мп_ЗаявкаНаРемонт.ID КАК IDРемонта,
+	мп_ЗаявкаНаРемонт.ДатаНачала КАК ДатаНачала,
+	мп_ЗаявкаНаРемонт.ДатаОкончания КАК ДатаОкончания
+ПОМЕСТИТЬ ВТ_ЗаявкиБезОтбора
+ИЗ
+	Документ.мп_ЗаявкаНаРемонт КАК мп_ЗаявкаНаРемонт
+		ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.мп_СкрытыеЗаявки КАК мп_СкрытыеЗаявки
+		ПО мп_ЗаявкаНаРемонт.Ссылка = мп_СкрытыеЗаявки.Документ
+ГДЕ
+	(мп_СкрытыеЗаявки.Документ ЕСТЬ NULL
+				И &amp;ПоказыватьСкрытыеЗаявки = ЛОЖЬ
+			ИЛИ &amp;ПоказыватьСкрытыеЗаявки = ИСТИНА)
+{ГДЕ
+	мп_ЗаявкаНаРемонт.Номер,
+	мп_ЗаявкаНаРемонт.Дата,
+	мп_ЗаявкаНаРемонт.Подразделение.*,
+	мп_ЗаявкаНаРемонт.Организация.*,
+	мп_ЗаявкаНаРемонт.ОбъектРемонта.*,
+	мп_ЗаявкаНаРемонт.ВидРемонта.*,
+	мп_ЗаявкаНаРемонт.ДатаНачала,
+	мп_ЗаявкаНаРемонт.ДатаОкончания,
+	мп_ЗаявкаНаРемонт.Комментарий,
+	мп_ЗаявкаНаРемонт.ДатаИнцидента,
+	мп_ЗаявкаНаРемонт.КонтактноеЛицоИнициатора,
+	мп_ЗаявкаНаРемонт.ДефектОписание,
+	мп_ЗаявкаНаРемонт.ОписаниеРемонта,
+	мп_ЗаявкаНаРемонт.КритичностьДефекта.*,
+	мп_ЗаявкаНаРемонт.ОбъектРемонта.Приоритет.* КАК ПриоритетОР}
+
+ИНДЕКСИРОВАТЬ ПО
+	IDЗаявки,
+	IDРемонта
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_ЗаявкиБезОтбора.Номер КАК Номер,
+	ВТ_ЗаявкиБезОтбора.Широта КАК Широта,
+	ВТ_ЗаявкиБезОтбора.Долгота КАК Долгота,
+	ВТ_ЗаявкиБезОтбора.Высота КАК Высота,
+	ВТ_ЗаявкиБезОтбора.НаименованиеОР КАК НаименованиеОР,
+	ВТ_ЗаявкиБезОтбора.Ссылка КАК Ссылка,
+	ВТ_ЗаявкиБезОтбора.IDЗаявки КАК IDЗаявки,
+	ВТ_ЗаявкиБезОтбора.IDРемонта КАК IDРемонта,
+	ВТ_ЗаявкиБезОтбора.ДатаНачала КАК ДатаНачала,
+	ВТ_ЗаявкиБезОтбора.ДатаОкончания КАК ДатаОкончания,
+	ВЫБОР
+		КОГДА ВТ_ЗаявкиБезОтбора.Долгота = 0
+				И ВТ_ЗаявкиБезОтбора.Широта = 0
+			ТОГДА "-"
+		ИНАЧЕ ВЫБОР
+				КОГДА ВТ_ЗаявкиБезОтбора.Широта - &amp;ТекШирота &lt; 0
+					ТОГДА -(ВТ_ЗаявкиБезОтбора.Широта - &amp;ТекШирота)
+				ИНАЧЕ ВТ_ЗаявкиБезОтбора.Широта - &amp;ТекШирота
+			КОНЕЦ * &amp;ДлинаГрадусаШироты + ВЫБОР
+				КОГДА ВТ_ЗаявкиБезОтбора.Долгота - &amp;ТекДолгота &lt; 0
+					ТОГДА -(ВТ_ЗаявкиБезОтбора.Долгота - &amp;ТекДолгота)
+				ИНАЧЕ ВТ_ЗаявкиБезОтбора.Долгота - &amp;ТекДолгота
+			КОНЕЦ * &amp;ДлинаГрадусаДолготы
+	КОНЕЦ КАК УдаленностьОР
+ПОМЕСТИТЬ ВТ_Заявки
+ИЗ
+	ВТ_ЗаявкиБезОтбора КАК ВТ_ЗаявкиБезОтбора
+ГДЕ
+	ВТ_ЗаявкиБезОтбора.Широта &lt;&gt; 0
+	И ВТ_ЗаявкиБезОтбора.Долгота &lt;&gt; 0
+
+ИНДЕКСИРОВАТЬ ПО
+	IDЗаявки,
+	IDРемонта
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_Заявки.Номер КАК Номер,
+	ВТ_Заявки.Широта КАК Широта,
+	ВТ_Заявки.Долгота КАК Долгота,
+	ВТ_Заявки.Высота КАК Высота,
+	ВТ_Заявки.НаименованиеОР КАК НаименованиеОР,
+	ВТ_Заявки.Ссылка КАК Ссылка,
+	ВТ_Заявки.IDЗаявки КАК IDЗаявки,
+	ВТ_Заявки.IDРемонта КАК IDРемонта,
+	ВТ_Заявки.ДатаНачала КАК ДатаНачала,
+	ВТ_Заявки.ДатаОкончания КАК ДатаОкончания
+ПОМЕСТИТЬ ВТ_ЗаявкиСОтборомПоУдаленности
+ИЗ
+	ВТ_Заявки КАК ВТ_Заявки
+{ГДЕ
+	ВТ_Заявки.УдаленностьОР}
+
+ИНДЕКСИРОВАТЬ ПО
+	IDЗаявки,
+	IDРемонта
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	мп_ПериодыРаботыНадЗаявкамиСрезПоследних.IDЗаявки КАК IDЗаявки,
+	мп_ПериодыРаботыНадЗаявкамиСрезПоследних.IDРемонта КАК IDРемонта,
+	мп_ПериодыРаботыНадЗаявкамиСрезПоследних.Статус КАК Статус
+ПОМЕСТИТЬ ВТ_СтатусыЗаявок
+ИЗ
+	РегистрСведений.мп_ПериодыРаботыНадЗаявками.СрезПоследних(
+			,
+			(IDЗаявки, IDРемонта) В
+				(ВЫБРАТЬ
+					ВТ_Заявки.IDЗаявки КАК IDЗаявки,
+					ВТ_Заявки.IDРемонта КАК IDРемонта
+				ИЗ
+					ВТ_ЗаявкиСОтборомПоУдаленности КАК ВТ_Заявки)) КАК мп_ПериодыРаботыНадЗаявкамиСрезПоследних
+
+ИНДЕКСИРОВАТЬ ПО
+	IDЗаявки,
+	IDРемонта
+;
+
+////////////////////////////////////////////////////////////////////////////////
+ВЫБРАТЬ
+	ВТ_Заявки.Номер КАК Номер,
+	ВТ_Заявки.Широта КАК Широта,
+	ВТ_Заявки.Долгота КАК Долгота,
+	ВТ_Заявки.Высота КАК Высота,
+	ВТ_Заявки.НаименованиеОР КАК НаименованиеОР,
+	ВТ_Заявки.Ссылка КАК Ссылка,
+	ВТ_Заявки.ДатаНачала КАК ДатаНачала,
+	ВТ_Заявки.ДатаОкончания КАК ДатаОкончания,
+	ВЫБОР
+		КОГДА ВТ_СтатусыЗаявок.Статус ЕСТЬ NULL
+			ТОГДА ЗНАЧЕНИЕ(Перечисление.мп_СтатусыДокументов.Зарегистрирован)
+		ИНАЧЕ ВТ_СтатусыЗаявок.Статус
+	КОНЕЦ КАК СтатусЗаявки,
+	ВЫБОР
+		КОГДА ВТ_СтатусыЗаявок.Статус = ЗНАЧЕНИЕ(Перечисление.мп_СтатусыДокументов.Выполнен)
+			ТОГДА ЗНАЧЕНИЕ(Перечисление.мп_ВариантыОтбораЗаявок.Выполненные)
+		КОГДА ВТ_Заявки.ДатаОкончания &lt; &amp;НачалоДня
+			ТОГДА ЗНАЧЕНИЕ(Перечисление.мп_ВариантыОтбораЗаявок.Просроченные)
+		КОГДА ВТ_Заявки.ДатаНачала &lt;= &amp;КонецДня
+				И ВТ_Заявки.ДатаОкончания &gt;= &amp;НачалоДня
+			ТОГДА ЗНАЧЕНИЕ(Перечисление.мп_ВариантыОтбораЗаявок.Текущие)
+		ИНАЧЕ ЗНАЧЕНИЕ(Перечисление.мп_ВариантыОтбораЗаявок.ПустаяСсылка)
+	КОНЕЦ КАК СтатусВФильтре
+{ВЫБРАТЬ
+	Номер,
+	Широта,
+	Долгота,
+	Высота,
+	НаименованиеОР,
+	Ссылка.*,
+	ДатаНачала,
+	ДатаОкончания}
+ИЗ
+	ВТ_ЗаявкиСОтборомПоУдаленности КАК ВТ_Заявки
+		ЛЕВОЕ СОЕДИНЕНИЕ ВТ_СтатусыЗаявок КАК ВТ_СтатусыЗаявок
+		ПО ВТ_Заявки.IDЗаявки = ВТ_СтатусыЗаявок.IDЗаявки
+			И ВТ_Заявки.IDРемонта = ВТ_СтатусыЗаявок.IDРемонта
+{ГДЕ
+	(ВЫБОР
+			КОГДА ВТ_СтатусыЗаявок.Статус ЕСТЬ NULL
+				ТОГДА ЗНАЧЕНИЕ(Перечисление.мп_СтатусыДокументов.Зарегистрирован)
+			ИНАЧЕ ВТ_СтатусыЗаявок.Статус
+		КОНЕЦ).* КАК СтатусЗаявки,
+	(ВЫБОР
+			КОГДА ВТ_СтатусыЗаявок.Статус = ЗНАЧЕНИЕ(Перечисление.мп_СтатусыДокументов.Выполнен)
+				ТОГДА ЗНАЧЕНИЕ(Перечисление.мп_ВариантыОтбораЗаявок.Выполненные)
+			КОГДА ВТ_Заявки.ДатаОкончания &lt; &amp;НачалоДня
+				ТОГДА ЗНАЧЕНИЕ(Перечисление.мп_ВариантыОтбораЗаявок.Просроченные)
+			КОГДА ВТ_Заявки.ДатаНачала &lt;= &amp;КонецДня
+					И ВТ_Заявки.ДатаОкончания &gt;= &amp;НачалоДня
+				ТОГДА ЗНАЧЕНИЕ(Перечисление.мп_ВариантыОтбораЗаявок.Текущие)
+			ИНАЧЕ ЗНАЧЕНИЕ(Перечисление.мп_ВариантыОтбораЗаявок.ПустаяСсылка)
+		КОНЕЦ).* КАК СтатусВФильтре}</query>
+		<autoFillFields>false</autoFillFields>
+	</dataSet>
+	<parameter>
+		<name>ПоказыватьСкрытыеЗаявки</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Показывать скрытые заявки</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:boolean</v8:Type>
+		</valueType>
+		<value xsi:type="xs:boolean">false</value>
+		<useRestriction>true</useRestriction>
+		<availableAsField>false</availableAsField>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>ДлинаГрадусаДолготы</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Длина градуса долготы</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:decimal</v8:Type>
+			<v8:NumberQualifiers>
+				<v8:Digits>0</v8:Digits>
+				<v8:FractionDigits>0</v8:FractionDigits>
+				<v8:AllowedSign>Any</v8:AllowedSign>
+			</v8:NumberQualifiers>
+		</valueType>
+		<value xsi:type="xs:decimal">0</value>
+		<useRestriction>true</useRestriction>
+		<availableAsField>false</availableAsField>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>ДлинаГрадусаШироты</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Длина градуса широты</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:decimal</v8:Type>
+			<v8:NumberQualifiers>
+				<v8:Digits>0</v8:Digits>
+				<v8:FractionDigits>0</v8:FractionDigits>
+				<v8:AllowedSign>Any</v8:AllowedSign>
+			</v8:NumberQualifiers>
+		</valueType>
+		<value xsi:type="xs:decimal">0</value>
+		<useRestriction>true</useRestriction>
+		<availableAsField>false</availableAsField>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>ТекДолгота</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Тек долгота</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:decimal</v8:Type>
+			<v8:NumberQualifiers>
+				<v8:Digits>0</v8:Digits>
+				<v8:FractionDigits>0</v8:FractionDigits>
+				<v8:AllowedSign>Any</v8:AllowedSign>
+			</v8:NumberQualifiers>
+		</valueType>
+		<value xsi:type="xs:decimal">0</value>
+		<useRestriction>true</useRestriction>
+		<availableAsField>false</availableAsField>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>ТекШирота</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Тек широта</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:decimal</v8:Type>
+			<v8:NumberQualifiers>
+				<v8:Digits>0</v8:Digits>
+				<v8:FractionDigits>0</v8:FractionDigits>
+				<v8:AllowedSign>Any</v8:AllowedSign>
+			</v8:NumberQualifiers>
+		</valueType>
+		<value xsi:type="xs:decimal">0</value>
+		<useRestriction>true</useRestriction>
+		<availableAsField>false</availableAsField>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>КонецДня</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Конец дня</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<availableAsField>false</availableAsField>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>НачалоДня</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Начало дня</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type>xs:dateTime</v8:Type>
+			<v8:DateQualifiers>
+				<v8:DateFractions>DateTime</v8:DateFractions>
+			</v8:DateQualifiers>
+		</valueType>
+		<value xsi:type="xs:dateTime">0001-01-01T00:00:00</value>
+		<useRestriction>true</useRestriction>
+		<availableAsField>false</availableAsField>
+		<use>Always</use>
+	</parameter>
+	<settingsVariant>
+		<dcsset:name>Основной</dcsset:name>
+		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
+			<dcsset:selection>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Ссылка</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>НаименованиеОР</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Номер</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДатаНачала</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>ДатаОкончания</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Высота</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Долгота</dcsset:field>
+				</dcsset:item>
+				<dcsset:item xsi:type="dcsset:SelectedItemField">
+					<dcsset:field>Широта</dcsset:field>
+				</dcsset:item>
+			</dcsset:selection>
+			<dcsset:item xsi:type="dcsset:StructureItemGroup">
+				<dcsset:order>
+					<dcsset:item xsi:type="dcsset:OrderItemAuto"/>
+				</dcsset:order>
+				<dcsset:selection>
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
+				</dcsset:selection>
+			</dcsset:item>
+		</dcsset:settings>
+	</settingsVariant>
+</DataCompositionSchema>

@@ -1,0 +1,308 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<LabelDecoration name="ДекорацияПояснение" id="36">
+			<TextColor>style:FieldSelectionBackColor</TextColor>
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>В 1С:ТОИР обнаружены незакрытые дефекты, похожие на регистрируемый. Передать документ все равно?</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ДекорацияПояснениеКонтекстноеМеню" id="37"/>
+			<ExtendedTooltip name="ДекорацияПояснениеРасширеннаяПодсказка" id="38"/>
+		</LabelDecoration>
+		<Table name="ПохожиеДефекты" id="1">
+			<Representation>List</Representation>
+			<ReadOnly>true</ReadOnly>
+			<UseAlternationRowColor>true</UseAlternationRowColor>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<FileDragMode>AsFile</FileDragMode>
+			<DataPath>ПохожиеДефекты</DataPath>
+			<CommandSet>
+				<ExcludedCommand>Add</ExcludedCommand>
+				<ExcludedCommand>Change</ExcludedCommand>
+				<ExcludedCommand>Copy</ExcludedCommand>
+				<ExcludedCommand>Delete</ExcludedCommand>
+				<ExcludedCommand>EndEdit</ExcludedCommand>
+				<ExcludedCommand>MoveDown</ExcludedCommand>
+				<ExcludedCommand>MoveUp</ExcludedCommand>
+				<ExcludedCommand>ShowRowRearrangement</ExcludedCommand>
+			</CommandSet>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ПохожиеДефектыКонтекстноеМеню" id="2"/>
+			<AutoCommandBar name="ПохожиеДефектыКоманднаяПанель" id="3">
+				<Autofill>false</Autofill>
+				<ChildItems>
+					<Button name="ПохожиеДефектыПередать" id="32">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.Передать</CommandName>
+						<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ПохожиеДефектыПередатьРасширеннаяПодсказка" id="33"/>
+					</Button>
+					<Button name="ПохожиеДефектыНеПередавать" id="34">
+						<Type>CommandBarButton</Type>
+						<CommandName>Form.Command.НеПередавать</CommandName>
+						<LocationInCommandBar>InCommandBarAndInAdditionalSubmenu</LocationInCommandBar>
+						<ExtendedTooltip name="ПохожиеДефектыНеПередаватьРасширеннаяПодсказка" id="35"/>
+					</Button>
+				</ChildItems>
+			</AutoCommandBar>
+			<ExtendedTooltip name="ПохожиеДефектыРасширеннаяПодсказка" id="4"/>
+			<SearchStringAddition name="ПохожиеДефектыСтрокаПоиска" id="5">
+				<AdditionSource>
+					<Item>ПохожиеДефекты</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПохожиеДефектыСтрокаПоискаКонтекстноеМеню" id="6"/>
+				<ExtendedTooltip name="ПохожиеДефектыСтрокаПоискаРасширеннаяПодсказка" id="7"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ПохожиеДефектыСостояниеПросмотра" id="8">
+				<AdditionSource>
+					<Item>ПохожиеДефекты</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ПохожиеДефектыСостояниеПросмотраКонтекстноеМеню" id="9"/>
+				<ExtendedTooltip name="ПохожиеДефектыСостояниеПросмотраРасширеннаяПодсказка" id="10"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ПохожиеДефектыУправлениеПоиском" id="11">
+				<AdditionSource>
+					<Item>ПохожиеДефекты</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ПохожиеДефектыУправлениеПоискомКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="ПохожиеДефектыУправлениеПоискомРасширеннаяПодсказка" id="13"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<ColumnGroup name="ПохожиеДефектыГруппа1" id="39">
+					<ExtendedTooltip name="ПохожиеДефектыГруппа1РасширеннаяПодсказка" id="40"/>
+					<ChildItems>
+						<ColumnGroup name="ПохожиеДефектыГруппа2" id="41">
+							<Group>Horizontal</Group>
+							<ExtendedTooltip name="ПохожиеДефектыГруппа2РасширеннаяПодсказка" id="42"/>
+							<ChildItems>
+								<InputField name="ПохожиеДефектыДатаОбнаружения" id="14">
+									<DataPath>ПохожиеДефекты.ДатаОбнаружения</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<Font ref="style:NormalTextFont" bold="true" italic="false" underline="false" strikeout="false" kind="StyleItem"/>
+									<ContextMenu name="ПохожиеДефектыДатаОбнаруженияКонтекстноеМеню" id="15"/>
+									<ExtendedTooltip name="ПохожиеДефектыДатаОбнаруженияРасширеннаяПодсказка" id="16"/>
+								</InputField>
+							</ChildItems>
+						</ColumnGroup>
+						<ColumnGroup name="ПохожиеДефектыГруппа3" id="43">
+							<Group>Horizontal</Group>
+							<ExtendedTooltip name="ПохожиеДефектыГруппа3РасширеннаяПодсказка" id="44"/>
+							<ChildItems>
+								<InputField name="ПохожиеДефектыВидДефекта" id="20">
+									<DataPath>ПохожиеДефекты.ВидДефекта</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПохожиеДефектыВидДефектаКонтекстноеМеню" id="21"/>
+									<ExtendedTooltip name="ПохожиеДефектыВидДефектаРасширеннаяПодсказка" id="22"/>
+								</InputField>
+								<InputField name="ПохожиеДефектыДефектПричина" id="17">
+									<DataPath>ПохожиеДефекты.ДефектПричина</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПохожиеДефектыДефектПричинаКонтекстноеМеню" id="18"/>
+									<ExtendedTooltip name="ПохожиеДефектыДефектПричинаРасширеннаяПодсказка" id="19"/>
+								</InputField>
+							</ChildItems>
+						</ColumnGroup>
+						<ColumnGroup name="ПохожиеДефектыГруппа4" id="45">
+							<Group>Horizontal</Group>
+							<ExtendedTooltip name="ПохожиеДефектыГруппа4РасширеннаяПодсказка" id="46"/>
+							<ChildItems>
+								<InputField name="ПохожиеДефектыКритичностьДефекта" id="23">
+									<DataPath>ПохожиеДефекты.КритичностьДефекта</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПохожиеДефектыКритичностьДефектаКонтекстноеМеню" id="24"/>
+									<ExtendedTooltip name="ПохожиеДефектыКритичностьДефектаРасширеннаяПодсказка" id="25"/>
+								</InputField>
+								<InputField name="ПохожиеДефектыОтветственный" id="29">
+									<DataPath>ПохожиеДефекты.Ответственный</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<ContextMenu name="ПохожиеДефектыОтветственныйКонтекстноеМеню" id="30"/>
+									<ExtendedTooltip name="ПохожиеДефектыОтветственныйРасширеннаяПодсказка" id="31"/>
+								</InputField>
+							</ChildItems>
+						</ColumnGroup>
+						<InputField name="ПохожиеДефектыДефектОписание" id="26">
+							<DataPath>ПохожиеДефекты.ДефектОписание</DataPath>
+							<EditMode>EnterOnInput</EditMode>
+							<MultiLine>true</MultiLine>
+							<TextColor>web:DarkGray</TextColor>
+							<ContextMenu name="ПохожиеДефектыДефектОписаниеКонтекстноеМеню" id="27"/>
+							<ExtendedTooltip name="ПохожиеДефектыДефектОписаниеРасширеннаяПодсказка" id="28"/>
+						</InputField>
+					</ChildItems>
+				</ColumnGroup>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="ПохожиеДефекты" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Похожие дефекты</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="ДатаОбнаружения" id="1">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Дата обнаружения</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:dateTime</v8:Type>
+						<v8:DateQualifiers>
+							<v8:DateFractions>DateTime</v8:DateFractions>
+						</v8:DateQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДефектПричина" id="2">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Непосредственная причина дефекта</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ВидДефекта" id="3">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид дефекта</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="КритичностьДефекта" id="4">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Критичность</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="ДефектОписание" id="5">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Описание</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Ответственный" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ответственный</v8:content>
+						</v8:item>
+					</Title>
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Передать" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Передать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Передать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.Ок</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>Передать</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+		<Command name="НеПередавать" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Не передавать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Не передавать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Picture>
+				<xr:Ref>CommonPicture.Отмена</xr:Ref>
+				<xr:LoadTransparent>true</xr:LoadTransparent>
+			</Picture>
+			<Action>НеПередавать</Action>
+			<Representation>TextPicture</Representation>
+			<CurrentRowUse>DontUse</CurrentRowUse>
+		</Command>
+	</Commands>
+	<Parameters>
+		<Parameter name="ПохожиеДефекты">
+			<Type/>
+		</Parameter>
+		<Parameter name="ПоказыватьКнопкиПередачи">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Parameter>
+	</Parameters>
+</Form>

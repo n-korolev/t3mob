@@ -1,0 +1,125 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<WindowOpeningMode>LockOwnerWindow</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+		<ChildItems>
+			<Button name="ФормаЗаписатьИЗакрыть" id="53">
+				<Type>CommandBarButton</Type>
+				<DefaultButton>true</DefaultButton>
+				<CommandName>Form.StandardCommand.WriteAndClose</CommandName>
+				<ExtendedTooltip name="ФормаЗаписатьИЗакрытьРасширеннаяПодсказка" id="54"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="BeforeWrite">ПередЗаписью</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<TitleTextColor>web:DarkGray</TitleTextColor>
+			<HorizontalAlign>Right</HorizontalAlign>
+			<EditMode>EnterOnInput</EditMode>
+			<TextColor>web:DarkGray</TextColor>
+			<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Направление" id="44">
+			<DataPath>Объект.Owner</DataPath>
+			<TitleTextColor>web:DarkGray</TitleTextColor>
+			<TitleLocation>Top</TitleLocation>
+			<HorizontalAlign>Right</HorizontalAlign>
+			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+			<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+			<ContextMenu name="НаправлениеКонтекстноеМеню" id="45"/>
+			<ExtendedTooltip name="НаправлениеРасширеннаяПодсказка" id="46"/>
+		</InputField>
+		<InputField name="Наименование" id="4">
+			<DataPath>Объект.Description</DataPath>
+			<TitleTextColor>web:DarkGray</TitleTextColor>
+			<TitleLocation>Top</TitleLocation>
+			<HorizontalAlign>Right</HorizontalAlign>
+			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+			<EditMode>EnterOnInput</EditMode>
+			<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="ВидДефекта" id="10">
+			<DataPath>Объект.ВидДефекта</DataPath>
+			<TitleTextColor>web:DarkGray</TitleTextColor>
+			<TitleLocation>Top</TitleLocation>
+			<HorizontalAlign>Right</HorizontalAlign>
+			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+			<EditMode>EnterOnInput</EditMode>
+			<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+			<ContextMenu name="ВидДефектаКонтекстноеМеню" id="11"/>
+			<ExtendedTooltip name="ВидДефектаРасширеннаяПодсказка" id="12"/>
+		</InputField>
+		<InputField name="ПричинаДефекта" id="41">
+			<DataPath>Объект.ПричинаДефекта</DataPath>
+			<TitleTextColor>web:DarkGray</TitleTextColor>
+			<TitleLocation>Top</TitleLocation>
+			<HorizontalAlign>Right</HorizontalAlign>
+			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+			<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+			<ContextMenu name="ПричинаДефектаКонтекстноеМеню" id="42"/>
+			<ExtendedTooltip name="ПричинаДефектаРасширеннаяПодсказка" id="43"/>
+		</InputField>
+		<InputField name="КритичностьДефекта" id="16">
+			<DataPath>Объект.КритичностьДефекта</DataPath>
+			<TitleTextColor>web:DarkGray</TitleTextColor>
+			<TitleLocation>Top</TitleLocation>
+			<HorizontalAlign>Right</HorizontalAlign>
+			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+			<EditMode>EnterOnInput</EditMode>
+			<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+			<ContextMenu name="КритичностьДефектаКонтекстноеМеню" id="17"/>
+			<ExtendedTooltip name="КритичностьДефектаРасширеннаяПодсказка" id="18"/>
+		</InputField>
+		<InputField name="ОписаниеДефекта" id="19">
+			<DataPath>Объект.ОписаниеДефекта</DataPath>
+			<TitleTextColor>web:DarkGray</TitleTextColor>
+			<TitleLocation>Top</TitleLocation>
+			<HorizontalAlign>Right</HorizontalAlign>
+			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+			<EditMode>EnterOnInput</EditMode>
+			<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+			<ContextMenu name="ОписаниеДефектаКонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="ОписаниеДефектаРасширеннаяПодсказка" id="21"/>
+		</InputField>
+		<InputField name="ПоследствиеДефекта" id="47">
+			<DataPath>Объект.ПоследствиеДефекта</DataPath>
+			<TitleTextColor>web:DarkGray</TitleTextColor>
+			<TitleLocation>Top</TitleLocation>
+			<HorizontalAlign>Right</HorizontalAlign>
+			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+			<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+			<ContextMenu name="ПоследствиеДефектаКонтекстноеМеню" id="48"/>
+			<ExtendedTooltip name="ПоследствиеДефектаРасширеннаяПодсказка" id="49"/>
+		</InputField>
+		<InputField name="НаправлениеНаУстранение" id="50">
+			<DataPath>Объект.НаправлениеНаУстранение</DataPath>
+			<TitleTextColor>web:DarkGray</TitleTextColor>
+			<TitleLocation>Top</TitleLocation>
+			<HorizontalAlign>Right</HorizontalAlign>
+			<GroupHorizontalAlign>Left</GroupHorizontalAlign>
+			<Font ref="style:NormalTextFont" height="9" kind="StyleItem"/>
+			<ContextMenu name="НаправлениеНаУстранениеКонтекстноеМеню" id="51"/>
+			<ExtendedTooltip name="НаправлениеНаУстранениеРасширеннаяПодсказка" id="52"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.мп_ТиповыеДефектыОборудования</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>
